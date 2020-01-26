@@ -33,6 +33,7 @@ Carriage style winding machine
 ## Automatic splice initiation
 The benefits of automatic splicing add up to significantly increased productivity, greater quality control and reduced waste. It consists of a tail grabber and automatic diameter calculated splice initiation technique. The precision shear wheel and anvil mechanism guarantees a clean cut and no overlap. The splicing technique is divided into two major categories based on the type of joint, they are, Butt splicing where adhesives are used and Lap splicing:lap joint by means of applying heat and pressing it.
 
+![winding machine](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/330px-Winder_01_Pengo.jpg?raw=true)
 ## Web break detection
 Some winders have sensors built in to monitor the web (thread, wire, etc. that is being wound). There are three common types of sensors:
 
