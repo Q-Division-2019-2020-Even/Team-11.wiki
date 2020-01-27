@@ -14,9 +14,9 @@ TEAM MEMBERS:
 * Portable
 
 ## CONSTRAINTS
-* Less weighted
+
 * 4.5*5 feet easily fit
-* Cost:>=3000
+* Cost:<=3000
 * Work continous for 40 minutes
 * 1 meter of thread/minute
 
