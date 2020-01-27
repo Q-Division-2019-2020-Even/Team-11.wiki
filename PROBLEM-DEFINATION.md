@@ -12,6 +12,7 @@ TEAM MEMBERS:
 ## OBJECTIVES
 * Automatic machine
 * Portable
+* Light weighted
 
 ## CONSTRAINTS
 
