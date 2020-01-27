@@ -5,7 +5,7 @@ TEAM MEMBERS:
 
 2) PRAJWAL REDDY KORI
 
-3)SHUSHANTE S NEELAGUND
+3)SUSHANTE S NEELAGUND
 
 4)SUSMITHA
 
@@ -41,6 +41,6 @@ Design a automatic thread weaving machine which is able to do accurately,it shou
 
 
 
-0
+
 
 
