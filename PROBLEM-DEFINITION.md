@@ -33,9 +33,9 @@ Design a automatic thread winding machine which is able to do accurately,it shou
 
 
 
-
-
-
+|sl.no|q|a|o,f,c|
+|--|--|--|--|
+|1|name|raj|nhjygfthdh|
 
 
 
