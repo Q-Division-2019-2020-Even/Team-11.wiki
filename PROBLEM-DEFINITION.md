@@ -18,8 +18,7 @@ TEAM MEMBERS:
 |4|What should be the size of machine|Dimenstions:4.5*5 sq.feet|Constraints|
 |5|Should the machine be user friendly|Yes|Objective|
 |6|How much machine can cost|Try to make it within Rs.3000|Constraints|
-|7|What other features are expected|* It should have a indicator to signal process completion
-* Must be clean and hygienic|Constraints|
+|7|What other features are expected|* It should have a indicator to signal process completion.* Must be clean and hygienic|Functions|
 
 ## OBJECTIVES
 * Automatic machine
