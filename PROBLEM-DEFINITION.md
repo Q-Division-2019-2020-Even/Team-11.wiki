@@ -9,6 +9,10 @@ TEAM MEMBERS:
 3)SUSHANTE S NEELAGUND
 
 4)SUSMITHA
+# QUESTION AND ANSWER
+|SL.NO|Question|Answer|Objective/Functions/Constraints|
+|--|--|--|--|
+|1|Should the machine be automatic or manual?|semiautomatic|Objective|
 
 ## OBJECTIVES
 * Automatic machine
