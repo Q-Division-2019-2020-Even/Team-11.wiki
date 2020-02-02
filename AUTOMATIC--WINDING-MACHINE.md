@@ -32,7 +32,7 @@ Carriage style winding machine
  Available features
 
 
-![winding machine](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/330px-Winder_01_Pengo.jpg?raw=true)
+![](https://www.taining.com.tw/attach/winder-5-spindles-tn35ef-a-new__i0s_1__51.jpg)
 ## Web break detection
 Some winders have sensors built in to monitor the web (thread, wire, etc. that is being wound). There are three common types of sensors:
 
