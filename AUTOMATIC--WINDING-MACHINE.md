@@ -41,7 +41,7 @@ Contact optic sensors
 Non-contact optic sensors
 Diameter roll Build rate calculation break detector or drum wrap detection
 An optical sensor is placed above or under the web to be controlled. Standard sensors are not affected by dirt, steam or temperatures up to 160 degrees Celsius. Optical sensors work by sending a beam of light at the web, and seeing if the light is reflected or not.
-
+![](https://media4.picsearch.com/is?SudZWlMtdV3RvU0gaBain_q2_YbNeQnbDav-qKX3UUc&height=236)
 ## Actuated knife cut-off
 It consists of a knife blade which is used to cut the web when the maximum roll diameter is reached. The knife blade is actuated either by means of pneumatic or electrical actuators.
 
