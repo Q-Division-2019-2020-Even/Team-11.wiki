@@ -22,6 +22,7 @@ TEAM MEMBERS:
 
 ## OBJECTIVES
 |SL.NO|OBJECTIVES|
+|--|--|
 |1| Semiautomatic machine|
 |2| Portable|
 |3| Light weighted|
@@ -30,6 +31,7 @@ TEAM MEMBERS:
 >>>DEFINITION:Design a semiautomatic  thread winding machine which is able to do accurately ,and it should be hygienic,user friendly and portable.
 ## CONSTRAINTS
 |SL.NO|CONSTRAINTS|
+|--|--|
 |1|4.5*5 sq.feet fit|
 |2| Cost:<=3000|
 |3| Work continous for 40 minutes|
@@ -38,6 +40,7 @@ TEAM MEMBERS:
 
 ## FUNCTIONS
 |SL.NO|FUNCTIONS|
+|--|--|
 |1| Wind the thread|
 |2|Hold spool|
 |3|Hold silk thread|
@@ -50,9 +53,7 @@ Design a automatic thread winding machine which is able to do accurately,it shou
 
 
 
-|sl.no|q|a|o,f,c|
-|--|--|--|--|
-|1|name|raj|nhjygfthdh|
+
 
 
 
