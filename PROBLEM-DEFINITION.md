@@ -21,20 +21,27 @@ TEAM MEMBERS:
 |7|What other features are expected|* It should have a indicator to signal process completion.* Must be clean and hygienic|Functions|
 
 ## OBJECTIVES
-* Automatic machine
-* Portable
-* Light weighted
-
+|SL.NO|OBJECTIVES|
+|1| Semiautomatic machine|
+|2| Portable|
+|3| Light weighted|
+|4|User friendly|
+|5|Hygienic|
+>>>DEFINITION:Design a semiautomatic  thread winding machine which is able to do accurately ,and it should be hygienic,user friendly and portable.
 ## CONSTRAINTS
-
-* 4.5*5 sq.feet fit
-* Cost:<=3000
-* Work continous for 40 minutes
-* 1 meter of thread/minute
+|SL.NO|CONSTRAINTS|
+|1|4.5*5 sq.feet fit|
+|2| Cost:<=3000|
+|3| Work continous for 40 minutes|
+|4|1 meter of thread/minute|
+>>>DEFINITION:Design a semiautomatic thread winding machine which is able to do accurately,and it t should be hygienic,user friendly and portable.Machine should not exceed the size of 4.5*5 feet ,should be able to wind thread of at least 1 meter per minute,budget should not exceed Rs.3000 and should work for 40 minutes.
 
 ## FUNCTIONS
-* Wind the thread
-* indicate that the process has been completed to the user.
+|SL.NO|FUNCTIONS|
+|1| Wind the thread|
+|2|Hold spool|
+|3|Hold silk thread|
+|4| indicate that the process has been completed to the user|
 
 ## PROBLEM DEFINITION
 Design a automatic thread winding machine which is able to do accurately,it should be portable machine,should not exceed the size of 4.5*5 sq.feet ,should be able to make thread of atleast 1 meter per minute,budget to build should not exceed Rs.3000 and it should work for 40 minutes continously .Machine should indicate the user after the thread winding process is completed and also if the thread in the machine is becoming less.
