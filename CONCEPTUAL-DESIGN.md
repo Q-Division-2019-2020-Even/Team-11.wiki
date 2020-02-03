@@ -3,7 +3,7 @@ Design a automatic thread winding machine which is able to do accurately,it shou
 ## MORPHOLOGICAL CHART
 ||mean-1|mean-2|mean-3|
 |--|--|--|--|
-|Handle spool|
+|Handle spool|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%202%20(2).jfif)|
 |Handle thread|
 |Sensing|electromagnetic sensor|Capacitive sensor|IR Sensor|
 |Indicator|Voice|buzzer|Led|
