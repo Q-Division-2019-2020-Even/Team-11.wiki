@@ -6,4 +6,4 @@ Design a automatic thread winding machine which is able to do accurately,it shou
 |Handle spool|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%202%20(2).jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%201.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%203.jfif)|
 |Handle thread|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%202%20(2).jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%201.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%203.jfif)|
 |Sensing|electromagnetic sensor![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/sensor%202.jfif)|Capacitive sensor![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/sensor%201.jfif)|IR Sensor![]![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/is.jfif)|
-|Indicator|Voice|buzzer|Led|
+|Indicator|Voice![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/voice.jfif)|buzzer|Led|
