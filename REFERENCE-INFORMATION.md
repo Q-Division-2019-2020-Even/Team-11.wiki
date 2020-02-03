@@ -19,7 +19,7 @@ Carriage style winding machine Available features Automatic splice initiation Th
 |SL.no|Component or parts used|Mechanism or Working principle Identified|Links|
 |--|--|--|--|
 |1|Motor|helps in rotation and movement for winding part|[motor](javascript: void(0))|	
-|2|Arduino|open-source electronic used for hardware and software|	
+|2|Arduino|open-source electronic used for hardware and software|[arduino](javascript:playVideo(3,'d8jB2Z_-7h8'))|	
 |3|Motor driver board|controls bipolar stepper motors which has built-intranslator|	
 |4|Coupler|accomadates misalignment between shafts and load conditions|	
 |5|linear bearing|Allows free movement of the shaft|	
