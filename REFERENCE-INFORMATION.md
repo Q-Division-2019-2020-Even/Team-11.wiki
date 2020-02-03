@@ -23,3 +23,4 @@ Carriage style winding machine Available features Automatic splice initiation Th
 |3|Motor driver board|controls bipolar stepper motors which has built-intranslator|	
 |4|Coupler|accomadates misalignment between shafts and load conditions|	
 |5|linear bearing|Allows free movement of the shaft|	
+## REFERENCES
