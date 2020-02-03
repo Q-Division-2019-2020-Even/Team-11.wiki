@@ -24,3 +24,10 @@ Carriage style winding machine Available features Automatic splice initiation Th
 |4|Coupler|accomadates misalignment between shafts and load conditions|	
 |5|linear bearing|Allows free movement of the shaft|	
 ## REFERENCES
+SL.NO	REFERENCES
+1	instructables.com
+2	mechatronics.com
+3	engineersgarage.com
+4	forums.adafruit.com
+5	forum.arduino.cc
+6	youtube
