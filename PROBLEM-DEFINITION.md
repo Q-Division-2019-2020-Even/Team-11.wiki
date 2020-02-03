@@ -36,7 +36,7 @@ TEAM MEMBERS:
 |2| Cost:<=3000|
 |3| Work continous for 40 minutes|
 |4|1 meter of thread/minute|
->>>DEFINITION:Design a semiautomatic thread winding machine which is able to do accurately,and it t should be user friendly and portable.Machine should not exceed the size of 4.5*5 feet ,should be able to wind thread of at least 1 meter per minute,budget should not exceed Rs.3000 and should work for 40 minutes.
+>>>DEFINITION:Design a semiautomatic thread winding machine which is able to do accurately,and it  should be user friendly and portable.Machine should not exceed the size of 4.5*5 feet ,should be able to wind thread of at least 1 meter per minute,budget should not exceed Rs.3000 and should work for 40 minutes.
 
 ## FUNCTIONS
 |SL.NO|FUNCTIONS|
