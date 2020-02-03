@@ -32,5 +32,6 @@ Carriage style winding machine Available features Automatic splice initiation Th
 |4|forums.adafruit.com|
 |5|forum.arduino.cc|
 |6|youtube|
-|7|[Thread winding machine arduino](https://youtu.be/bpbsI_17k4s)|
-|8|[thread winding machine](https://youtu.be/FovKKOP4ps4)|
+|7|wikipedia|
+|8|[Thread winding machine arduino](https://youtu.be/bpbsI_17k4s)|
+|9|[thread winding machine](https://youtu.be/FovKKOP4ps4)|
