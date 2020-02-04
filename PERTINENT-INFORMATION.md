@@ -88,4 +88,4 @@ Carriage style winding machine Available features Automatic splice initiation Th
 8.[Thread winding machine arduino](https://youtu.be/bpbsI_17k4s)
 9.[thread winding machine](https://youtu.be/FovKKOP4ps4)
 10.https://www.youtube.com/watch?v=FovKKOP4ps4
-11.
+11.https://www.ijraset.com/fileserve.php?FID=6581
