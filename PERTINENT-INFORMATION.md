@@ -49,6 +49,8 @@ It consists of a knife blade which is used to cut the web when the maximum roll 
 
 ## Manual or automatic roll change
 The rolls have to be changed when the maximum roll diameter is reached this can be achieved either manually or automatically. The unit consists of a regulating circuit, which detects the web speed and speed of the carriage. The regulator sets the web speed and speed of the carriage by comparing the web tension with an adjustable web tension set point. Modern automated winders are capable of reasonable high speed roll set change and core introduction, Tissue winders making toilet roll can change over at running speed, Paper and board winders need to stop the winding process to cut the sheet and glue the paper on to a new wind up core, Top line winders introduce the paper core through a maintenance pit down stairs, with web interruption time as low as 15 seconds, More traditional, winders actual web stopped set turn out change time can be as low as 45 seconds, these modern change efficiency upgrades, make it possible for mills to maintain production over one winder for each paper machine and still carry out maintenance with out risk to product quality.
+##REFERENCE INFORMATION
+
 What is Winding machine: A winding machine is a machine for wrapping string,cord, thread, yarn, rope, copper wire, ribbon, tape, etc. onto a spool, bobbin, reel, etc.
 
 ![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/WINDING%20MACHINE.jfif)
