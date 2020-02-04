@@ -26,5 +26,6 @@ Design a automatic thread winding machine which is able to do accurately,it shou
 ![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/pugh%20chart.jfif)
 ## JUSTIFICATION:
 ![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/JUSTIFICATION%201.jfif)
+![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/JUSTIFICATION%202.jfif)
 
 
