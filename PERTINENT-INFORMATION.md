@@ -78,14 +78,12 @@ Carriage style winding machine Available features Automatic splice initiation Th
 |4|Coupler|accomadates misalignment between shafts and load conditions|	
 |5|linear bearing|Allows free movement of the shaft|	
 ## REFERENCES
-|SL.NO|REFERENCES|
-|--|--|
-|1|instructables.com|
-|2|mechatronics.com|
-|3|engineersgarage.com|
-|4|forums.adafruit.com|
-|5|forum.arduino.cc|
-|6|youtube|
-|7|wikipedia|
-|8|[Thread winding machine arduino](https://youtu.be/bpbsI_17k4s)|
-|9|[thread winding machine](https://youtu.be/FovKKOP4ps4)|
+1.instructables.com
+2.mechatronics.com
+3.engineersgarage.com
+4.forums.adafruit.com
+5.forum.arduino.cc
+6.youtube
+7.wikipedia
+8.[Thread winding machine arduino](https://youtu.be/bpbsI_17k4s)|
+9.[thread winding machine](https://youtu.be/FovKKOP4ps4)|
