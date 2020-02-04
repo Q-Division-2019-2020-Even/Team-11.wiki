@@ -76,8 +76,7 @@ Carriage style winding machine Available features Automatic splice initiation Th
 |2|Arduino|open-source electronic used for hardware and software|https://www.arduino.cc/|	
 |3|Motor driver board|controls bipolar stepper motors which has built-intranslator|http://www.alselectro.com/motor-driver-boards-1.html|	
 |4|Coupler|accomadates misalignment between shafts and load conditions|https://www.minicircuits.com/WebStore/Couplers.html|
-|5|linear bearing|Allows free movement of the shaft|
-www.ozak-linear.com|	
+|5|linear bearing|Allows free movement of the shaft|www.ozak-linear.com|	
 ## REFERENCES
 1.instructables.com
 2.mechatronics.com
