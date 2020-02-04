@@ -11,5 +11,6 @@ Design a automatic thread winding machine which is able to do accurately,it shou
 |Indicator|Voice![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/voice.jfif)|buzzer![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/buzzer.jfif)|Led![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/led.jfif)|
 |Motors|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/motor%201.jpg)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/motor.jpg)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/normal%20dc%20motor.jpg)|
 |aurdino|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/ar.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/ard.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/arduino.jfif)|
+|Storage|
 ## DESIGNS:
 ###  Design 1
