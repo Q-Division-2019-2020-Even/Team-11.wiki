@@ -9,6 +9,8 @@ TEAM MEMBERS:
 3)SUSHANTE S NEELAGUND
 
 4)SUSMITHA
+## NEED STATEMENT
+Wire winding coils are used in motors, solenoids, inductors, and many other electrical equipments. Today, coil windings are no more preferred by laborers. Industrial machine is much efficient and fast in doing this job. An industry which manufactures such machines is interested in making ready a small scale demo machine.
 # QUESTION AND ANSWER
 |SL.NO|Question|Answer|Objective/Functions/Constraints|
 |--|--|--|--|
