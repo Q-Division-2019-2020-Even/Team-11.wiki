@@ -15,7 +15,7 @@ Design a automatic thread winding machine which is able to do accurately,it shou
 |cut the thread|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/cutter%201.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/cutter%203.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/cutter.jfif)|
 ## DESIGNS:
 ###  Design 1
-
+![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/design%206.2.jfif)
 ### Design 2
 
 ### Design 3
