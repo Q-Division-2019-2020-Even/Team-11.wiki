@@ -12,7 +12,7 @@ Design a automatic thread winding machine which is able to do accurately,it shou
 |Hold thread|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%202%20(2).jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%201.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%203.jfif)|
 |stepper motor|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/stepper%20moter.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/stepper%20motor%201.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/stepper%20motor%203.jfif)|
 |pulley|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/pulley%201.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/pulley%202.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/pulley%203.jfif)|
-|cut the thread|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/cutter%201.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/cutter%203.jfif)|
+|cut the thread|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/cutter%201.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/cutter%203.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/cutter.jfif)|
 ## DESIGNS:
 ###  Design 1
 ![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/design.jfif)
