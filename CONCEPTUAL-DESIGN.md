@@ -5,13 +5,13 @@ Design a automatic thread winding machine which is able to do accurately,it shou
 ## MORPHOLOGICAL CHART
 ||mean-1|mean-2|mean-3|
 |--|--|--|--|
-|Handle spool|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/spool.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%201.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%203.jfif)|
+|Hold spool|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/spool.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%201.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%203.jfif)|
 |Sensing|electromagnetic sensor![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/sensor%202.jfif)|Capacitive sensor![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/sensor%201.jfif)|IR Sensor![]![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/is.jfif)|
 |Indicator|Voice![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/voice.jfif)|buzzer![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/buzzer.jfif)|Led![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/led.jfif)|
 |Motors|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/motor%201.jpg)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/motor.jpg)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/normal%20dc%20motor.jpg)|
 |aurdino|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/ar.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/ard.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/arduino.jfif)|
 |Storage|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/storage%201.jfif)|
-|Handle thread|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%202%20(2).jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%201.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%203.jfif)|
+|Hold thread|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%202%20(2).jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%201.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%203.jfif)|
 |pulley|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/pulley%201.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/pulley%202.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/pulley%203.jfif)|
 ## DESIGNS:
 ###  Design 1
