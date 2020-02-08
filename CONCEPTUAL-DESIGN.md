@@ -17,7 +17,7 @@ Design a automatic thread winding machine which is able to do accurately,it shou
 ###  Design 1
 ![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/design%206.2.jfif)
 ### Design 2
-
+![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/des1.23.jfif)
 ### Design 3
 ![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/design%203.jfif)
 ### Design 4
