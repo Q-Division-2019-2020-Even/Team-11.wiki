@@ -17,7 +17,7 @@ Wire winding coils are used in motors, solenoids, inductors, and many other elec
 |1|Should the machine be automatic or manual?|semiautomatic|Objective|
 |2|Machine should be fixed or portable|Portable|Objective|
 |3|Weight of the machine|light weight|Objective|
-|4|What should be the size of machine|Dimenstions: 2.5*2 sq.feet|Constraints|
+|4|What should be the size of machine|Dimensions: 2.5*2 sq.feet|Constraints|
 |5|Should the machine be user friendly|Yes|Objective|
 |6|How much machine can cost|Try to make it within Rs.3000|Constraints|
 |7|What other features are expected|* It should have a indicator to signal process completion.|Functions|
@@ -31,15 +31,15 @@ Wire winding coils are used in motors, solenoids, inductors, and many other elec
 |3| Light weighted|
 |4|User friendly|
 
->>>DEFINITION:Design a semiautomatic  winding machine which should be user friendly and portable.
+>>>DEFINITION:Design a semiautomatic  winding machine which should be light weighted,user friendly and portable.
 ## CONSTRAINTS
 |SL.NO|CONSTRAINTS|
 |--|--|
 |1|2.5*2 sq.feet fit|
 |2| Cost:<=3000|
-|3| Work continous for 40 minutes|
+|3| Work continuous for 40 minutes|
 |4|1 meter of thread/minute|
->>>DEFINITION:Design a semiautomatic winding machine which is able to do ,and it  should be user friendly and portable.Machine should not exceed the size of 2.5*2 feet ,should be able to wind thread of at least 1 meter per minute,budget should not exceed Rs.3000 and should work for 40 minutes.
+>>>DEFINITION:Design a semiautomatic winding machine which  should be  light weighted ,user friendly and portable.Machine should not exceed the size of 2.5*2 feet ,should be able to wind thread of at least 1 meter per minute,budget should not exceed Rs.3000 and should work for 40 minutes.
 
 ## FUNCTIONS
 |SL.NO|FUNCTIONS|
@@ -50,7 +50,7 @@ Wire winding coils are used in motors, solenoids, inductors, and many other elec
 |4| indicate that the process has been completed to the user|
 
 ## PROBLEM DEFINITION
-Design a semiautomatic  winding machine which should be portable machine,should not exceed the size of 2.5*2 sq.feet ,should be able to make thread of atleast 1 meter per minute,budget to build should not exceed Rs.3000 and it should work for 40 minutes continously .Machine should indicate the user after the thread winding process is completed and also if the thread in the machine is becoming less.
+Design a semiautomatic  winding machine which should be light weighted,user friendly and portable machine,should not exceed the size of 2.5*2 sq.feet ,should be able to make thread of atleast 1 meter per minute,budget to build should not exceed Rs.3000 and it should work for 40 minutes continuously .Machine should indicate the user after the thread winding process is completed and also if the thread in the machine is becoming less.
 
 
 
