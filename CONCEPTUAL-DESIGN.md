@@ -6,7 +6,7 @@ Design a automatic thread winding machine which  should be light weighted,user f
 ||mean-1|mean-2|mean-3|
 |--|--|--|--|
 |Hold spool|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/spool.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%201.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%203.jfif)|
-|Indicator|Voice![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/voice.jfif)|buzzer![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/buzzer.jfif)|
+|Indicator|Voice![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/voice.jfif)|buzzer![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/buzzer.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/leed.jfif)|
 |Hold thread|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%202%20(2).jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%201.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%203.jfif)|
 |pulley|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/pulley%201.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/pulley%202.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/pulley%203.jfif)|
 |cut the thread|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/cutter%201.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/cutter%203.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/cutter.jfif)|
