@@ -50,7 +50,7 @@ Wire winding coils are used in motors, solenoids, inductors, and many other elec
 |4| indicate that the process has been completed to the user|
 
 ## PROBLEM DEFINITION
-Design a semiautomatic thread winding machine which is able to do accurately,it should be portable machine,should not exceed the size of 2.5*2 sq.feet ,should be able to make thread of atleast 1 meter per minute,budget to build should not exceed Rs.3000 and it should work for 40 minutes continously .Machine should indicate the user after the thread winding process is completed and also if the thread in the machine is becoming less.
+Design a semiautomatic  winding machine which should be portable machine,should not exceed the size of 2.5*2 sq.feet ,should be able to make thread of atleast 1 meter per minute,budget to build should not exceed Rs.3000 and it should work for 40 minutes continously .Machine should indicate the user after the thread winding process is completed and also if the thread in the machine is becoming less.
 
 
 
