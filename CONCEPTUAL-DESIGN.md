@@ -10,7 +10,7 @@ Design a seautomatic  winding machine which  should be light weighted,user frien
 |Hold thread|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%202%20(2).jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%201.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/handle%203.jfif)|
 |pulley|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/pulley%201.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/pulley%202.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/pulley%203.jfif)|
 |cut the thread|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/cutter%201.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/cutter%203.jfif)|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/cutter.jfif)|
-|Switch|
+|Switch|![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/switch%201.jfif)|
 ## DESIGNS:
 ###  Design 1
 ![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/design%206.2.jfif)
