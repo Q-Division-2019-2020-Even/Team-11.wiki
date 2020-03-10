@@ -7,3 +7,6 @@
 
 ## BATTERY SIZING AND MOTOR SIZING
 ![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/BATTERY%20SIZING%20(2).jpeg)
+
+## CIRCUIT DIAGRAM
+![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/Screenshot%20(11).png)
