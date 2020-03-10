@@ -4,3 +4,6 @@
 
 ## BILL OF MATERIALS
 ![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/Screenshot%20(10).png)
+
+## BATTERY SIZING AND MOTOR SIZING
+![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/BATTERY%20SIZING%20(2).jpeg)
