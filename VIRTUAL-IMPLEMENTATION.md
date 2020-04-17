@@ -29,12 +29,28 @@
 ### ASSEMBLY
 ![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/Screenshot%20(22).png)
 
-##INTERFACE PERFORMANCE SPECIFICATION
-###Subsystems Identified:
-1.Uniform Winding Unit
-2.Spool Winding Unit
-3.Cutting Unit
-|Uniform winding Unit|Spool Winding Unit|Cutting Unit|
+## INTERFACE PERFORMANCE SPECIFICATION
+### Subsystems Identified:
+1.Uniform Threading Unit.
+2.Spool Winding Unit.
+3.Cutting Unit.
+|Uniform Threading Unit|Spool Winding Unit|Cutting Unit|
+|--|--|--|
 |Material Interaction|Yes|...|
 |Data Interaction|...|...|
 |Spatial Interaction|Yes|...|
+
+|Spool Winding Unit|Uniform Threading Unit|Cutting Unit|
+|--|--|--|
+|Material Interaction|Yes|Yes|
+|Data Interaction|...|...|
+|Spatial Interaction|Yes|Yes
+
+|Cutting Unit|Spool Winding Unit|Uniform Threading Unit|
+|--|--|--|
+|Material Interaction|Yes|...|
+|Data Interaction|...|...|
+|Spatial Interaction|Yes|...|
+
+
+
