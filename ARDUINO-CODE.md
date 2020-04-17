@@ -1,6 +1,6 @@
 ## CODE
-|#include<Servo.h>|
-|Servo MyServo;//create servo object to control cttter|
+#include<Servo.h>
+Servo MyServo;//create servo object to control cttter
 int pos=0;
 void setup() 
 {
