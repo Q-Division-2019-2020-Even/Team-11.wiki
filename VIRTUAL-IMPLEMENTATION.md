@@ -34,7 +34,7 @@
 1.Uniform Threading Unit.
 2.Spool Winding Unit.
 3.Cutting Unit.
-|Uniform Threading Unit|Spool Winding Unit|Cutting Unit|
+|Uniform Threading Unit|Spool Winding Unit||Spool Winding Unit|
 |--|--|--|
 |Material Interaction|Yes|...|
 |Data Interaction|...|...|
@@ -51,6 +51,26 @@
 |Material Interaction|Yes|...|
 |Data Interaction|...|...|
 |Spatial Interaction|Yes|...|
+
+|Uniform Threading Unit|Spool Winding Unit|Cutting Unit|
+|--|--|--|
+|Material Interaction|Material:silk of 2 mm thickness|...|
+|Data Interaction|...|...|
+|Spatial Interaction|Degrees of freedom=2 i.e for winding and another for fro motion|...|
+
+|Spool Winding Unit|Uniform Threading Unit|Cutting Unit|
+|--|--|--|
+|Material Interaction|Material:silk of 2 mm thickness|Material:silk of 2 mm thickness|
+|Data Interaction|...|...|
+|Spatial Interaction|Degrees of freedom=2 i.e for winding and another for fro motion|Degrees of freedom=2 i.e for winding and another for fro motion|
+
+|Cutting Unit|Spool Winding Unit|Uniform Threading Unit|
+|--|--|--|
+|Material Interaction|Material:silk of 2 mm thickness|...|
+|Data Interaction|...|...|
+|Spatial Interaction|Degrees of freedom=2 i.e for winding and another for fro motion|...|
+
+
 
 
 
