@@ -1,3 +1,4 @@
 ## CODE
 #include<servo.h>
-servo.MyServo
+
+Servo.MyServo
