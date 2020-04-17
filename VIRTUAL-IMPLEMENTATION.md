@@ -3,7 +3,25 @@
 
 
 ## BILL OF MATERIALS
-![](https://github.com/Q-Division-2019-2020-Even/Team-11/blob/master/Screenshot%20(10).png)
+|Sl.no|Part name|Material with which the part is made up of|Specification of the part|Quantity required|Fabrication process if needed|
+|--|--|--|--|--|--|
+|1.|Base|Foam sheet|(30*15)cm,1cm thickness|1|Cutting and Bending|
+|2.|Reel|Plastic| 5cm length,6cm diameter|1|--|
+|3.|Spool|Plastic|15cm length,8cm diamater|1|--|
+|4.|Blades|Steel|1cm wide,0.7mm thickness,2.3cm length|1|cutting|
+|5.|R ubber Bands|--|small|1|--|
+|6.|DC geared motor|--|12v,60rpm|1|--|
+|7.|Gears|--|1cm diameter|2|--|
+|8.|Thread guide|Acrylic sheet|17cm|2|laser cutting|
+|9.|Servo motor|--|180 degree|2|--|
+|10.|Micro controller|Arduino Mega|AT2560|1|--|
+|11.|sensor|Photoelectric speed sensor|outer diameter 22mm,bore diameter 3.5mm,0.3mm thickness|1|--|
+|12.|display|OLED display|0.96inches|1|--|
+|13.|Nuts|--|0.4cm|10|--|
+|14.|Bolts|--|0.41cm|10|--|
+|15.|Holders|Acrylic sheet|12cm|2|Laser cutting|
+|16.|LED Lights|--|--|1|--|
+
 
 ## BATTERY SIZING AND MOTOR SIZING
 ## 1.DC MOTOR
