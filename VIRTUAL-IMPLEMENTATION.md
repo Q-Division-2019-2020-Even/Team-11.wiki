@@ -101,6 +101,7 @@ A battery of 12V required.
 3.Cutting Unit.
 
 |Uniform Threading Unit|Spool Winding Unit|Cutting Unit|
+|--|--|--|
 |Material Interaction|Yes|...|
 |Data Interaction|...|...|
 |Spatial Interaction|Yes|...|
