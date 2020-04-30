@@ -1,105 +1,97 @@
-## CODE
-#include<Servo.h>
+#include <Servo.h>
 
-Servo MyServo;//create servo object to control cttter
 
-int pos=0;
+Servo myservo;
 
-void setup() 
+Servo MyServo;                 // create servo object to control cutter
 
-{
+                // twelve servo objects can be created on most boards
 
-  myservo.attach(5);//attaches the servo on pin 5 to the servo object 
 
-  pinMode(7,OUTPUT);//attach dc motor to pin 7
+int pos = 0;
 
-  pinMode(8,OUTPUT);//connect stepper motor to pin 8
+void setup() {
 
-  pinMode(9,OUTPUT);//connect stepper motor to pin 9
+pinMode(8, OUTPUT);                 //connect led to pin 8
 
-   // loop over the pin array and set them all to output:
+myservo.attach(10);                 // attaches the servo on pin 10 to the servo object
 
-  for (int thisLed = 0; thisLed < ledCount; thisLed++) {
 
-    pinMode(ledPins[10], OUTPUT);
+pinMode(9, OUTPUT);                 //connect led to pin 9
 
-  }
+myservo.attach(11);                 // attaches the servo on pin 11 to the servo object
 
-   Serial.begin(9600);
+
+MyServo.attach(10);
+
+pinMode(7, OUTPUT);                 //attach dc motor to pin 7
+
+Serial.begin(9600);
 
 }
 
 
-void loop()// the loop function runs over and over again forever
+// the loop function runs over and over again forever
 
-{
+void loop() {
 
-  for(int i=0;i<1000;i++)
-
-  {
-
-    digitalWrite(7, HIGH); 
-
-    
-  for (pos = 0; pos <= 180; pos += 1) { // goes from 0 degrees to 180 degrees
-
-    // in steps of 1 degree
-
-    MyServo.write(pos);              // tell servo to go to position in variable 'pos'
-
-    delay(15);                       // waits 15ms for the servo to reach the position
-
-  }
-
-  for (pos = 180; pos >= 0; pos -= 1) { // goes from 180 degrees to 0 degrees
-
-    MyServo.write(pos);              // tell servo to go to position in variable 'pos'
-
-    delay(15);                       // waits 15ms for the servo to reach the position
-
-  }  
+for(int i=0;i<1000;i++) { digitalWrite(8, HIGH);
 
 
- // read the potentiometer:
+for (pos = 0; pos <= 180; pos += 1) {                 // goes from 0 degrees to 180 degrees
 
-  int sensorReading = analogRead(analogPin);
+// in steps of 1 degree
 
-  // map the result to a range from 0 to the number of LEDs:
+MyServo.write(pos);                 // tell servo to go to position in variable 'pos'
 
-  int ledLevel = map(sensorReading, 0, 1023, 0, ledCount);
+delay(15);                 // waits 15ms for the servo to reach the position
+
+} for (pos = 180; pos >= 0; pos -= 1) {                 // goes from 180 degrees to 0 degrees
+
+MyServo.write(pos);                 // tell servo to go to position in variable 'pos'
+
+delay(15);                 // waits 15ms for the servo to reach the position
+
+}
+
+}
 
 
-  // loop over the LED array:
+digitalWrite(LED_BUILTIN, HIGH);                 // turn the LED on (HIGH is the voltage level)
 
-  for (int thisLed = 0; thisLed < ledCount; thisLed++) {
+delay(1000);                 // wait for a second
 
-    // if the array element's index is less than ledLevel,
+digitalWrite(LED_BUILTIN, LOW);                 // turn the LED off by making the voltage LOW
 
-    // turn the pin for this element on:
+delay(1000);
 
-    if (thisLed < ledLevel) {
 
-      digitalWrite(ledPins[10], HIGH);
+for (pos = 0; pos <= 180; pos += 1) {                 // goes from 0 degrees to 180 degrees
 
-    }
+// in steps of 1 degree
 
-    // turn off all pins higher than the ledLevel:
+myservo.write(pos);                 // tell servo to go to position in variable 'pos'
 
-    else {
+delay(15);                 // waits 15ms for the servo to reach the position
 
-      digitalWrite(ledPins[10], LOW);
+}
 
-    }
+for (pos = 180; pos >= 0; pos -= 1) {                 // goes from 180 degrees to 0 degrees
 
-  }
+myservo.write(pos);                 // tell servo to go to position in variable 'pos'
 
-for (pos = 60; pos <= 120; pos += 1) { // goes from  degrees to  degrees
+delay(15);                 // waits 15ms for the servo to reach the position
+
+}
+
+
+ for (pos = 60; pos <= 120; pos += 1) { // goes from  degrees to  degrees
 
     myservo.write(pos);              // tell servo to go to position in variable 'pos'
 
     delay(15);                       // waits 15ms for the servo to reach the position
 
-}
+  }
 
   for (pos = 120; pos >= 60; pos -= 1) { // goes from  degrees to  degrees
 
@@ -109,6 +101,4 @@ for (pos = 60; pos <= 120; pos += 1) { // goes from  degrees to  degrees
 
   }
 
-                   
 }
-  
